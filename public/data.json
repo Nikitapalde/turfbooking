@@ -1,0 +1,27 @@
+{
+  "data": {
+    "contact": {
+      "TURF_ADDRESS": "Cecilia Chapman, 711 - 2880 Nulla St., Mankato Mississippi 96522, (257) 563 - 7401",
+      "WHATSAPP_NUMBER": "919422333387",
+      "MOBILE_ONE": "+91 000 000 0000",
+      "MOBILE_TWO": "+91 000 000 0000",
+      "EMAIL_ADDRESS": "myturf@gmail.com",
+      "TURF_MAP_IFRAME": "<iframe src='https: //www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.413298725236!2d73.80196637496375!3d18.555396682544973!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bfc1d596f0bb%3A0xe3530548a597ca1!2sATJOIN%20PVT.%20LTD.!5e0!3m2!1sen!2sin!4v1705666376857!5m2!1sen!2sin' width='100%' height='200' style={{ border:0 }} allowfullscreen='' loading='lazy' referrerpolicy='no-referrer-when-downgrade'></iframe>"
+    },
+    "social_media_links": {
+      "FACEBOOK_LINK": "https://www.facebook.com/",
+      "INSTAGRAM_LINK": "https://www.instagram.com/",
+      "TWITTER_LINK": "https://www.twitter.com/",
+      "WHATSAPP_LINK": "https://api.whatsapp.com/send/?phone=918290908396&text=Hi"
+    },
+    "court_response_message": {
+      "courtAddedSuccess": "Court Added Successfully.",
+      "courtUpdatedSuccess": "Court Updated Successfully.",
+      "courtDeleteSuccess": "Court is Deleted Successfully.",
+      "courtStatusUpdateSuccess": "Court Status is Updated Successfully."
+    },
+    "copyrights": {
+      "copyright_text": "Copyright © 2023. <b>MY TURF</b> | Designed By <Link to={'https://www.atjoin.in'}><span style='font-weight: bold; color:#D3682A;'>ATJOIN PVT. LTD.</span></Link>"
+    }
+  }
+}
